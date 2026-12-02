@@ -34,6 +34,15 @@ Models were evaluated on a stratified 80/20 train-test split using class weighti
 | **XGBoost Classifier (Winner)** | **74.88%** | **0.5181** | **0.7647** | **0.6177** | **0.8212** |
 
 ---
+## 🖥️ Application Preview
+
+### 1. Real-Time Churn Risk Scoring
+![Streamlit Dashboard](images/dashboard.png)
+
+### 2. Local Feature Interpretability (SHAP Waterfall)
+![SHAP Waterfall Plot](images/shap_waterfall.png)
+
+--
 
 ## 🛠️ Tech Stack
 * **Data Manipulation & SQL:** Python, Pandas, NumPy, DuckDB
