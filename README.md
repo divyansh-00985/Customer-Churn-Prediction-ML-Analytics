@@ -40,7 +40,7 @@ Models were evaluated on a stratified 80/20 train-test split using class weighti
 ![Streamlit Dashboard](Images/dashboard.png)
 
 ### 2. Local Feature Interpretability (SHAP Waterfall)
-![SHAP Waterfall Plot](Images/shap_waterfall.png)
+![SHAP Waterfall Plot](Images/SHAP_waterfall.png)
 
 --
 
