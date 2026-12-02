@@ -37,10 +37,10 @@ Models were evaluated on a stratified 80/20 train-test split using class weighti
 ## 🖥️ Application Preview
 
 ### 1. Real-Time Churn Risk Scoring
-![Streamlit Dashboard](images/dashboard.png)
+![images/dashboard.png]
 
 ### 2. Local Feature Interpretability (SHAP Waterfall)
-![SHAP Waterfall Plot](images/shap_waterfall.png)
+![images/shap_waterfall.png]
 
 --
 
